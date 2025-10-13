@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "0c57bf26a3bb80f2",
+    "type": "split",
+    "children": [
+      {
+        "id": "f352330e137c73c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c4c7add0a1005cdb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "git使用记录/ssh key的生成与使用.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ssh key的生成与使用"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a75b4f87fde0b35",
+    "type": "split",
+    "children": [
+      {
+        "id": "354cba139d6f03b8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c9917822281120a6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b96d6ce74512073b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "36c0b570bf8e3a60",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 413.5
+  },
+  "right": {
+    "id": "eedc3740a1553e45",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c1df03cfd17cbfc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d5457d182eed532",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "云安库/重新安装系统.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 重新安装系统"
+            }
+          },
+          {
+            "id": "388e137831dee34f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "云安库/重新安装系统.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 重新安装系统"
+            }
+          },
+          {
+            "id": "4f87db0c16c30565",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dfd06c8ee0b93c7a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "云安库/重新安装系统.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 重新安装系统"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "c4c7add0a1005cdb",
+  "lastOpenFiles": [
+    "VPS统一环境/统一安装依赖.md",
+    "3d71611ca93e783f2cc2793dc455d75e.png",
+    "SF32/SF32需要研究的东西.md",
+    "SF32/SF32平台预研.md",
+    "SF32/SF32的开发资源链接.md",
+    "git使用记录/ssh key的生成与使用.md",
+    "公司培训信息/定位模式.md",
+    "git使用记录",
+    "公司培训信息/部门分工.md",
+    "公司培训信息/案例.md",
+    "工作记录/25-10-9.md",
+    "经济/货币之初.md",
+    "思考/人.md",
+    "定位方案会议记录.md",
+    "辅助AI编程工具学习记录.md",
+    "设备成功率低怎么调.md",
+    "项目命名规范.md",
+    "信标需要的日志.md",
+    "一个产品必要的软件配套.md",
+    "Pasted image 20251013113123.png",
+    "云安库/obsidian/增加外链方式.md",
+    "云安库/obsidian/文本加粗方式.md",
+    "云安库/inssider软件作用.md",
+    "云安库/JLINK驱动安装.md",
+    "云安库/rtos初始化流程.md",
+    "云安库/Telink MCU运行速度评估.md",
+    "云安库/OM6626/OM6629芯片.md",
+    "云安库/OM6626/OM6626芯片预研(一).md",
+    "工作记录",
+    "思考",
+    "经济",
+    "公司培训信息",
+    "VPS统一环境",
+    "SF32"
+  ]
+}

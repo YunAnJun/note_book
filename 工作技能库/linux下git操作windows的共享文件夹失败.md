@@ -1,0 +1,4 @@
+
+linux下在为windows文件夹建立git库失败了。
+
+但是可以在windows下建立git仓库，然后在linux上操作git仓库

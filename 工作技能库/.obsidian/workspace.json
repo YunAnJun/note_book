@@ -1,0 +1,287 @@
+{
+  "main": {
+    "id": "3591555936965cc1",
+    "type": "split",
+    "children": [
+      {
+        "id": "db5c4dca34014fa5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "06ebd1f3413400db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2025-06-19.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-06-19"
+            }
+          },
+          {
+            "id": "7c5679f6e07afe1e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "机器人项目/项目计划.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "项目计划"
+            }
+          },
+          {
+            "id": "fcc7a9bec82df0cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "机器人项目/项目计划.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "项目计划"
+            }
+          },
+          {
+            "id": "11b3fc83bc08c55b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "esp32笔记/idf使用笔记.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "idf使用笔记"
+            }
+          },
+          {
+            "id": "66d7c42aa4f2cbc4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2025-07-29.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-07-29"
+            }
+          },
+          {
+            "id": "f4088b044982b53e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linux下的VPN使用.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "linux下的VPN使用"
+            }
+          },
+          {
+            "id": "161ff1d01260174a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "linux下v2ray的自启动.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "linux下v2ray的自启动"
+            }
+          }
+        ],
+        "currentTab": 6
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a3370a9de7f5e03",
+    "type": "split",
+    "children": [
+      {
+        "id": "408f8fcb168935cb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b142d50326cad90c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c3a7ceb04e4e0cca",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "5bd7890b4465c291",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2653ea6db1fe3410",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa4b4676aa1b020c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "47fd22aa7f1e60db",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ddns技术详解.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "ddns技术详解 的反向链接列表"
+            }
+          },
+          {
+            "id": "f9ff6742f06da729",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "ddns技术详解.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "ddns技术详解 的出链列表"
+            }
+          },
+          {
+            "id": "cad4e39ed9785212",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2a9b9b0b1f0a4ecb",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ddns技术详解.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "ddns技术详解 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "161ff1d01260174a",
+  "lastOpenFiles": [
+    "linux下的VPN使用.md",
+    "VMware不同机器无法自适应窗口.md",
+    "linux下v2ray的自启动.md",
+    "2025-07-29.md",
+    "2025-07-29-心情.md",
+    "windows和ubuntu上的vmware异同.md",
+    "VMware的虚拟机镜像扩大问题.md",
+    "windows删除EFI分区.md",
+    "制作一个ddns容器.md",
+    "ddns技术详解.md",
+    "linux安装pip.md",
+    "ros2系统.md",
+    "开发环境总结.md",
+    "机器人控制知识总结.md",
+    "宏观政治经济/2025-7-17宏观政治经济.md",
+    "宏观政治经济",
+    "esp32笔记/idf使用笔记.md",
+    "esp32笔记/esp学习笔记.md",
+    "esp32笔记/esp-idf安装.md",
+    "机器人项目/项目计划.md",
+    "2025-06-19.md",
+    "机器人项目",
+    "VPN项目",
+    "2025-06-07.md",
+    "立创IED/发光二极管经验值.md",
+    "立创IED",
+    "esp32笔记",
+    "欢迎.md"
+  ]
+}

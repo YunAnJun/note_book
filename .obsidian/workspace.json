@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ab413c2919dad78a",
+        "id": "f70972ff37ac25a3",
         "type": "tabs",
         "children": [
           {
-            "id": "816f108ade54530f",
+            "id": "52ab2d704be4f128",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "公司工作/公司账号管理.md",
+                "file": "git使用记录/git合并提交.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "公司账号管理"
+              "title": "git合并提交"
             }
           }
         ]
@@ -53,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "git",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 847.5
   },
   "right": {
     "id": "366f06c6beb8a98f",
@@ -169,49 +169,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "816f108ade54530f",
+  "active": "52ab2d704be4f128",
   "lastOpenFiles": [
-    "生活/日记/2025-12-5.md",
-    "Pasted image 20251205172216.png",
-    "Pasted image 20251205172121.png",
-    "Pasted image 20251205172056.png",
-    "3d71611ca93e783f2cc2793dc455d75e.png",
-    "公司工作/项目开发(核心)/MK8000/纯uwb.md",
-    "公司工作/公司账号管理.md",
-    "公司工作/系统必备工具.md",
-    "公司工作/项目开发(核心)/SF32/整体评估.md",
-    "公司工作/暂存文件夹/mk8000调参后重新测试.md",
-    "公司工作/暂存文件夹/序.md",
-    "公司工作/行政管理总结/技术分享会议/定位方案会议记录.md",
-    "公司工作/行政管理总结/技术分享会议/EFR32xG小无线.md",
-    "公司工作/行政管理总结/月度总结会议/十二月份月度计划.md",
-    "公司工作/项目开发(核心)/SF32/SF32项目需要实现的功能.md",
-    "公司工作/项目开发(核心)/SF32/SF32平台预研.md",
-    "公司工作/项目开发(核心)/SF32/SF32的开发资源链接.md",
-    "公司工作/项目开发(核心)/SF32/SF32存储参数地址.md",
-    "公司工作/行政管理总结/月度总结会议/十月份月度计划.md",
-    "公司工作/项目开发(核心)/SF32/屏幕验证.md",
-    "公司工作/软件使用心得/git使用记录/切换到commit上，并且在commit上生成新的分支.md",
-    "公司工作/软件使用心得/git使用记录/放弃指定文件夹之外的修改.md",
-    "公司工作/软件使用心得/git使用记录/将提交合并到分支.md",
-    "公司工作/软件使用心得/git使用记录/模板--gitignore.md",
-    "公司工作/软件使用心得/git使用记录/git合并提交.md",
-    "公司工作/软件使用心得/git使用记录/git连接远程仓库.md",
-    "公司工作/软件使用心得/git使用记录/git提交.md",
-    "公司工作/软件使用心得/git使用记录/git学习记录.md",
-    "公司工作/软件使用心得/git使用记录/git中屏蔽文件的方法.md",
     "Untitled.base",
-    "Untitled.canvas",
-    "Untitled 2.base",
     "Untitled 1.base",
-    "生活/暂存文件夹",
-    "公司工作/暂存文件夹",
-    "公司工作/新建文件夹",
-    "生活/计算机爱好/Untitled",
-    "公司工作/开发方法论",
-    "公司工作/软件方法论",
-    "公司工作/项目开发(核心)/MK8000",
-    "438b203eb886ba0bc7303bf0888478b9.png",
-    "Pasted image 20251013113123.png"
+    "云安库/git学习记录/将提交合并到分支.md",
+    "工作技能库/yocot学习记录/yocto定制自己的系统步骤.md",
+    "git使用记录/ssh key的生成与使用.md",
+    "SF32/SF32的开发资源链接.md",
+    "工作技能库/yocot学习记录/recipes-配方的概念.md",
+    "云安库/obsidian/obsidian学习记录.md",
+    "机场搭建/VPN项目/linux下的VPN使用.md",
+    "工作技能库/linux下git操作windows的共享文件夹失败.md",
+    "云安库/git学习记录/git中屏蔽文件的方法.md",
+    "云安库/git学习记录/git提交.md",
+    "云安库/重新安装系统.md",
+    "工作技能库/衡山派学习/资源链接.md",
+    "云安库/开发环境搭建/虚拟开发环境问题.md",
+    "项目命名规范.md",
+    "云安库/嵌入式项目资料模板.md",
+    "云安库/git学习记录/模板--gitignore.md",
+    "工作技能库/衡山派学习/环境搭建.md",
+    "工作技能库/yocot学习记录/构建rock 4a系统.md",
+    "工作技能库/yocot学习记录/更改uboot和kernel需要注意的问题.md",
+    "云安库/git学习记录/放弃指定文件夹之外的修改.md",
+    "日记/2025-09-29.md",
+    "git使用记录/git合并提交.md",
+    "git使用记录/目录概述.md",
+    "机场搭建/VPN项目/xboard.md",
+    "家庭组网/宽带账号密码.md",
+    "机场搭建/VPN项目",
+    "机场搭建",
+    "家庭组网",
+    "网心云环境",
+    "工作技能库/docker",
+    "3d71611ca93e783f2cc2793dc455d75e.png",
+    "Pasted image 20251013113123.png",
+    "工作技能库/嵌入式CBB/crc库",
+    "工作技能库/嵌入式CBB/yos",
+    "工作技能库/嵌入式CBB/通信协议",
+    "工作技能库/嵌入式CBB/日志系统"
   ]
 }

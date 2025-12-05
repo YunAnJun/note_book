@@ -8,3 +8,5 @@
 date一致
 ## 最终原因
 版本问题，客户端是v28,e而服务器端是v27。将客户端的程序替换服务器端即可。
+
+https://crackair.gitbook.io/xrayr-project/xrayr-xia-zai-he-an-zhuang/install/docker

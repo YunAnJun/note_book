@@ -13,6 +13,8 @@
 *.map
 *.exp
 
+.obsidian/workspace.json
+
 # Precompiled Headers
 *.gch
 *.pch

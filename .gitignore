@@ -14,6 +14,8 @@
 *.exp
 
 .obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
 
 # Precompiled Headers
 *.gch
